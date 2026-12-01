@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:qasimha_checkout/qasimha_checkout.dart';
+import 'package:qasimha_sdk/qasimha_sdk.dart';
 
 void main() {
   runApp(const ExampleApp());

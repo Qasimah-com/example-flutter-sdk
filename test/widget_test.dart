@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:qasimha_checkout_example/main.dart';
+import 'package:qasimha_sdk_example/main.dart';
 
 void main() {
   testWidgets('renders the checkout form and the promo section', (

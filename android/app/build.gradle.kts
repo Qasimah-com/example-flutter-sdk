@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.qasimha.qasimha_checkout_example"
+    namespace = "com.qasimha.qasimha_sdk_example"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -14,7 +14,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.qasimha.qasimha_checkout_example"
+        applicationId = "com.qasimha.qasimha_sdk_example"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode

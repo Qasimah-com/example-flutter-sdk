@@ -2,7 +2,7 @@ import Flutter
 import UIKit
 import XCTest
 
-@testable import qasimha_checkout
+@testable import qasimha_sdk
 
 class RunnerTests: XCTestCase {
 

@@ -1,4 +1,4 @@
-# qasimha_checkout example
+# qasimha_sdk example
 
 New to Qasimha? Start with [Getting started](../../../docs/getting-started.md).
 
